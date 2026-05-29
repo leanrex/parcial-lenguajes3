@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción a Curso - Lenguajes III</title>
+  
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Formulario de Inscripción al Curso</h2>
+       
+        <form id="registroForm">
+            
+            <div class="form-group">
+                <label for="nombre">Nombre y Apellido:</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+                <div id="errorNombre" class="error-msg"></div>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="dni">DNI:</label>
+                <input type="text" id="dni" placeholder="Ej: 12345678">
+                <div id="errorDni" class="error-msg"></div>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+                <input type="date" id="fechaNacimiento">
+                <div id="errorFecha" class="error-msg"></div>
+            </div>
+
+            
+            <div id="mensajeExito" class="success-msg"></div>
+
+            
+            <div class="button-group">
+                <button type="button" id="btnEnviar">Enviar</button>
+                <button type="button" id="btnPreguntas">Preguntas</button>
+            </div>
+        </form>
+
+       
+        <div id="resultadoPreguntas" class="preguntas-container"></div>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
